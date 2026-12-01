@@ -1050,7 +1050,7 @@ wheels = [
 
 [[package]]
 name = "muffin-rest"
-version = "17.0.0"
+version = "17.1.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "apispec" },
@@ -1058,9 +1058,9 @@ dependencies = [
     { name = "muffin" },
     { name = "typing-extensions", marker = "python_full_version < '3.13'" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/93/dd/ceb7d5815426be40a0458e9123a1fdf1a6eca915f936115e77831e7bd759/muffin_rest-17.0.0.tar.gz", hash = "sha256:9a7e089130c03fcc0613ef6c9faec23880e7238d170214cd0d4d118d7c4eb523", size = 29477, upload-time = "2026-11-19T02:10:31.26Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/88/12/0b2346afe0d2bbee7c8ffaadf486a16459b06fcbc88568320a009e91bd71/muffin_rest-17.1.0.tar.gz", hash = "sha256:6a1a21b5488686303d80648f9d3b6a2042e76cf04c65880d0aa6242a098b7759", size = 29610, upload-time = "2026-11-23T13:40:02.512Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/78/f7/8f4e781dd257f3981b6175c99e4e495a989dbb532beacac32d3fa9785957/muffin_rest-17.0.0-py3-none-any.whl", hash = "sha256:8d0effc8d8e56d6dee5543622576cbff4ccfcf6e9a917ff6402b989392bacbf5", size = 40925, upload-time = "2026-11-19T02:10:30.111Z" },
+    { url = "https://files.pythonhosted.org/packages/45/46/01cbfb055dec979e6536bcea78c743b8d2a21dd873d28ce1e8aed6bee077/muffin_rest-17.1.0-py3-none-any.whl", hash = "sha256:5a3e31c4450ef112cf9e143632887f2c2ae0ab17eafa0b0fc2330fbcee6862cc", size = 41104, upload-time = "2026-11-23T13:40:01.358Z" },
 ]
 
 [[package]]
