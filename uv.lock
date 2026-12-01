@@ -1035,7 +1035,7 @@ wheels = [
 
 [[package]]
 name = "muffin-peewee-aio"
-version = "4.0.2"
+version = "4.0.3"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "muffin" },
@@ -1043,9 +1043,9 @@ dependencies = [
     { name = "peewee-aio" },
     { name = "peewee-migrate" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/cf/d7/3f1e926af0abdb765c4cf4c9e9faca80fcebbcd4d287fe0be693108a575a/muffin_peewee_aio-4.0.2.tar.gz", hash = "sha256:d0a5af5617826206d4ddfd80ccf813a1e432b32d73c1cde8061f446b61de347d", size = 12687, upload-time = "2026-11-19T00:07:20.565Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/f2/84/41e7e8690286b1bfb5ff2a928e5b39dcba120f3e0c112d8c24e76addadf1/muffin_peewee_aio-4.0.3.tar.gz", hash = "sha256:4127f26951a3b165c2b0f200db1d642bf145e9c1a852d4e158c97c39b9691baa", size = 12725, upload-time = "2026-11-19T11:56:39.724Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/5d/66/b2ef3b09e96c7d81d5e46f6d98565273b87354af91f86d37063ca2bbe0fc/muffin_peewee_aio-4.0.2-py3-none-any.whl", hash = "sha256:349299fdf2b3880af31b4d68866edf7c8f5b817f35465afc62478637c65c9e4b", size = 12859, upload-time = "2026-11-19T00:07:19.574Z" },
+    { url = "https://files.pythonhosted.org/packages/14/1c/9f99eb1b7546209d611fccd187e8458ff8e4a8621db8552e24aafcbfc2cf/muffin_peewee_aio-4.0.3-py3-none-any.whl", hash = "sha256:4707e828260b0503d44c6e80d15f8f94760e3dd63ad0e9832d2581539085a48c", size = 12872, upload-time = "2026-11-19T11:56:38.606Z" },
 ]
 
 [[package]]
