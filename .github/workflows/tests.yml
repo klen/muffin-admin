@@ -48,7 +48,7 @@ jobs:
         with:
           node-version: lts/*
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v6
         id: modules
         with:
           path: frontend/node_modules
