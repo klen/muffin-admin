@@ -1,5 +1,5 @@
 import * as icons from "@mui/icons-material"
-import { stringify } from "query-string"
+import queryString from "query-string"
 import { fetchUtils } from "ra-core"
 import type { TAdminPath } from "./types"
 
@@ -49,7 +49,7 @@ export function makeRequest(url: string, params: APIParams = {}) {
   const { data, query, ...opts } = params || {}
 
   if (data) opts.body = JSON.stringify(data)
-  if (query) url = `${url}?${stringify(query)}`
+  if (query) url = `${url}?${queryString.stringify(query)}`
 
   return fetchUtils.fetchJson(url, {
     ...opts,
