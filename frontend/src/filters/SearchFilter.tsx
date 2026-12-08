@@ -3,7 +3,7 @@ import { InputAdornment } from "@mui/material"
 import clsx from "clsx"
 import debounce from "lodash/debounce"
 import { useTranslate } from "ra-core"
-import { useState } from "react"
+import { useEffect, useState } from "react"
 import {
   ResettableTextField,
   type SearchInputProps,
@@ -16,6 +16,12 @@ export function SearchFilter({ source, className, ...props }: SearchInputProps) 
   const { field } = useInput({ source, ...props })
   const [searchValue, setSearchValue] = useState(field.value || "")
   const resource = useResourceContext()
+
+  // The filter form has no default values, so filters applied from the URL or the store
+  // arrive after mount and have to be reflected in the local input state
+  useEffect(() => {
+    setSearchValue(field.value || "")
+  }, [field.value])
 
   const onBlur = () => field.onChange(searchValue)
   const label = translate(`resources.${resource}.fields.${source}`)
