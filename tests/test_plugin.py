@@ -1,6 +1,7 @@
 from muffin_rest import APIError
 
 from muffin_admin import AdminHandler, Plugin
+from muffin_admin.plugin import VERSION
 
 
 async def test_plugin(app):
@@ -31,6 +32,15 @@ async def test_basic_files(app, client):
     assert res.status_code == 200
     text = await res.text()
     assert "muffin-admin js files" in text
+
+
+async def test_main_js_version(app, client):
+    Plugin(app)
+
+    res = await client.get("/admin")
+    assert res.status_code == 200
+    text = await res.text()
+    assert f"/admin/main.js?v={VERSION}" in text
 
 
 async def test_custom_assets_order(app, client):
