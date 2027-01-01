@@ -915,25 +915,25 @@ wheels = [
 
 [[package]]
 name = "modconfig"
-version = "1.3.3"
+version = "2.2.0"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/d3/82/9c8cd93adf1f89aadb9ecf0c35e5f86c257410b5ef76c6b8f87793c38e4c/modconfig-1.3.3.tar.gz", hash = "sha256:40b67c82ed835e23deea190ed29f1075090cc66e41bb7b1f90b66800fa7dae60", size = 6647, upload-time = "2026-11-19T11:50:04.44Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/65/5e/a725034b1a64f813f8796504ebc8eec80b1df8f9795589d5fe0e73998f42/modconfig-2.2.0.tar.gz", hash = "sha256:de2a2942b5e52e5b103e29577ad20bfe793385271b23ba249229b6e2127ee6a2", size = 16748, upload-time = "2026-12-28T18:56:41.364Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/32/fc/48acd86e056c50bc8b3dbe47dd1936207302d22e86117d532f9b0ad2ce3a/modconfig-1.3.3-py3-none-any.whl", hash = "sha256:4d0de26de76544ea7f9fc44a77d20e065b2e708db694832ce5405e6658b784ad", size = 6974, upload-time = "2026-11-19T11:50:03.641Z" },
+    { url = "https://files.pythonhosted.org/packages/8b/68/0a2b1054eaf4e0fa164cf716403215340997f2f35a7ebbc8749e534130df/modconfig-2.2.0-py3-none-any.whl", hash = "sha256:db362531be3e7defad7c4ece7a33b2814595af4748c28aaa112699d5552e37d3", size = 10888, upload-time = "2026-12-28T18:56:40.46Z" },
 ]
 
 [[package]]
 name = "muffin"
-version = "3.5.2"
+version = "3.5.3"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "asgi-tools" },
     { name = "modconfig" },
     { name = "orjson" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/0f/50/4cf2cb40ff08438766bf69db486cb17d8e0f3b9753e8bf7a41114bb6dea3/muffin-3.5.2.tar.gz", hash = "sha256:e3251e5c16616d4c74e881f186900edb780c38f7b955f87a1c2f286e3a46be78", size = 14459, upload-time = "2026-11-23T13:55:34.222Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/32/e9/4c3f2a50c829aa564449d6093386836986a73302882767c60ef67e632bff/muffin-3.5.3.tar.gz", hash = "sha256:8ac0256a4edc055468ed924d6609a593594a0af9c78703efed97bbb2becf8608", size = 14447, upload-time = "2026-12-28T18:45:03.792Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/17/ce/1f5c8bbb816cba26c3b234e81296573968f145541736309eab038081d848/muffin-3.5.2-py3-none-any.whl", hash = "sha256:cc22f093df339778ed702535822f233ef391ed785b823b75cca5b8d2cab5ebda", size = 17732, upload-time = "2026-11-23T13:55:32.977Z" },
+    { url = "https://files.pythonhosted.org/packages/c1/e7/212b537cd50091f46c93a6ab101607f88b8f2c7c04444919f068c43efb9a/muffin-3.5.3-py3-none-any.whl", hash = "sha256:81fbb5aa1cebed33c9c0f4a92eef10dbfcb9360ffdb08b1caa4eaccc36323812", size = 17709, upload-time = "2026-12-28T18:45:02.476Z" },
 ]
 
 [[package]]
