@@ -3085,9 +3085,9 @@ qs@^6.14.0, qs@^6.15.2:
     side-channel "^1.1.1"
 
 query-string@^10.0.0:
-  version "10.0.0"
-  resolved "https://registry.yarnpkg.com/query-string/-/query-string-10.0.0.tgz#fbc0743e6a0e0c1a600f2d1d399ce42521e17b0d"
-  integrity sha512-QYodx/Ywk8lCcOmsyupXVN91yWPAdjq0xVqE2FE2BHFYnma71C8txR8JCBptjzoUpkfAK7Qjua9VjYRTru4LYg==
+  version "10.0.1"
+  resolved "https://registry.yarnpkg.com/query-string/-/query-string-10.0.1.tgz#2d62b5cc29b8e0aaed2c6e735fe393eea72808f5"
+  integrity sha512-DomU7H6OZqUL42OM7JgUAqeO6Mti6RkjukP0i2Q0Zq9n34QQoNiL+Whpzm/s3GXfCBkuXTFlvzczWMvhbeSdpw==
   dependencies:
     filter-obj "^6.1.0"
     split-on-first "^4.0.0"
